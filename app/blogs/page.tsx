@@ -14,6 +14,15 @@ export const metadata = {
 export default function BlogPage() {
     const blogs = [
         {
+            id: 81,
+            title: "Medicaid Work Requirements Start January 1. CMS Just Offered States a Soft Landing.",
+            desc: "CMS offered states a hold-harmless period until June 2027 on Medicaid work requirements. Here is what it means for hospital eligibility checks and revenue.",
+            image: "/images/medicaid-work-requirements-hospitals-2027.webp",
+            alt: "Hospital registration staff assisting a patient with Medicaid eligibility while a CMS document and calendar highlight the 2027 work requirements and optional hold-harmless period.",
+            link: '/blogs/medicaid-work-requirements-hospitals-2027',
+            date: 'November 24, 2026'
+        },
+        {
             id: 80,
             title: "CMS Just Released a Clinical AI Roadmap. Here Is What It Means for Your Hospital.",
             desc: "CMS released its Clinical Super Intelligence Roadmap on November 13. Here is what it says, what it does not require and how hospitals should prepare now.",
