@@ -14,6 +14,24 @@ export const metadata = {
 export default function BlogPage() {
     const blogs = [
         {
+            id: 83,
+            title: "CMS Extended the Home Health Enrollment Moratorium. Existing Agencies Should Read This Twice.",
+            desc: "CMS extended its home health agency enrollment moratorium six months from November 12. Here is what it means for existing agencies, billing and compliance.",
+            image: "/images/cms-home-health-enrollment-moratorium-2026.webp",
+            alt: "Home healthcare nurse assisting an elderly patient alongside a CMS enrollment moratorium notice and calendar highlighting the six-month extension effective November 12, 2026.",
+            link: '/blogs/home-health-agency-enrollment-moratorium',
+            date: 'December 3, 2026'
+        },
+        {
+            id: 82,
+            title: "HCA Is Putting AI in Nurse Shift Handoffs. The Rollout Playbook Matters More Than the Model.",
+            desc: "HCA's AI nurse handoff tool rated 97% accurate in beta and is expanding. Here is what it teaches leaders about clinical AI nurses will actually use.",
+            image: "/images/hca-ai-nurse-handoff-tool-2026.webp",
+            alt: "Two nurses reviewing an AI-generated patient handoff summary on a digital screen, illustrating HCA Healthcare’s use of AI to support nurse shift transitions.",
+            link: '/blogs/hca-ai-nurse-handoff-tool',
+            date: 'December 2, 2026'
+        },
+        {
             id: 81,
             title: "Medicaid Work Requirements Start January 1. CMS Just Offered States a Soft Landing.",
             desc: "CMS offered states a hold-harmless period until June 2027 on Medicaid work requirements. Here is what it means for hospital eligibility checks and revenue.",
