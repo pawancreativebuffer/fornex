@@ -14,6 +14,33 @@ export const metadata = {
 export default function BlogPage() {
     const blogs = [
         {
+            id: 86,
+            title: "The Government Shutdown Disrupted Healthcare IT. What Hospitals Did Next Tells You Something Important.",
+            desc: "The November 2026 government shutdown cut telehealth extensions along with safety-net pay. Hospital IT buyers shifted to must-haves. Here is what that means now.",
+            image: "/images/government-shutdown-healthcare-it-2026.webp",
+            alt: "Hospital clinician reviewing healthcare operations on a laptop, with the US Capitol in the background and visual indicators highlighting lapsed telehealth extensions and disrupted safety-net hospital payments.",
+            link: '/blogs/government-shutdown-healthcare-it-2026',
+            date: 'December 4, 2026'
+        },
+        {
+            id: 85,
+            title: "Weill Cornell Patient Data Was Entered Into AI Tools Without Authorization. This Will Keep Happening.",
+            desc: "Weill Cornell patient data was entered into AI tools without authorization in November 2026. Here is what happened along with what every hospital must do now.",
+            image: "/images/weill-cornell-ai-patient-data-breach.webp",
+            alt: "Healthcare professional reviewing patient information alongside AI platforms on a laptop, illustrating the reported unauthorized use of Weill Cornell patient data in AI tools.",
+            link: '/blogs/weill-cornell-ai-patient-data-breach',
+            date: 'December 4, 2026'
+        },
+        {
+            id: 84,
+            title: "Two Hospital Systems Just Lost $7.8 Million to an AI Impersonation Scheme. Here Is What Happened.",
+            desc: "Two US hospital systems lost $7.8M to an AI impersonation scheme. Here is how it worked, what the DOJ found and what every hospital finance team needs to change.",
+            image: "/images/ai-impersonation-fraud-hospitals-2026.webp",
+            alt: "Hospital finance professional reviewing an urgent $7.8 million wire transfer request while an AI-generated executive appears on a video call, illustrating AI impersonation fraud in healthcare.",
+            link: '/blogs/ai-impersonation-fraud-hospitals-2026',
+            date: 'December 4, 2026'
+        },
+        {
             id: 83,
             title: "CMS Extended the Home Health Enrollment Moratorium. Existing Agencies Should Read This Twice.",
             desc: "CMS extended its home health agency enrollment moratorium six months from November 12. Here is what it means for existing agencies, billing and compliance.",
