@@ -14,6 +14,24 @@ export const metadata = {
 export default function BlogPage() {
     const blogs = [
         {
+            id: 88,
+            title: "Ohio State Wexner Signed a 5-Year Smart Hospital Deal With Microsoft. Here Is Why It Matters Beyond the Press Release.",
+            desc: "Ohio State Wexner Medical Center and Microsoft signed a 5-year smart hospital deal. Here is what the partnership covers along with what it means for hospital IT.",
+            image: "/images/smart-hospital-microsoft-2026.webp",
+            alt: "Healthcare professional reviewing an AI-enabled hospital dashboard outside the Ohio State Wexner Medical Center, illustrating the five-year smart hospital partnership with Microsoft and its focus on clinical workflows, integrated infrastructure, EHR connectivity and patient monitoring.",
+            link: '/blogs/smart-hospital-microsoft-2026',
+            date: 'December 8, 2026'
+        },
+        {
+            id: 87,
+            title: "Hospitals Spent Billions on Revenue Cycle AI. They Wrote Off More Money Anyway.",
+            desc: "Kodiak estimates US hospitals wrote off $132.2B in 2025 despite rising AI budgets. Most of it is bad debt, not denials. Here is where to focus first.",
+            image: "/images/hospital-revenue-leakage-2025.webp",
+            alt: "Hospital finance professional reviewing a revenue cycle analytics dashboard showing the estimated $132.2 billion in US hospital revenue losses from bad debt and final insurance denials in 2025.",
+            link: '/blogs/hospital-revenue-leakage-2025',
+            date: 'December 7, 2026'
+        },
+        {
             id: 86,
             title: "The Government Shutdown Disrupted Healthcare IT. What Hospitals Did Next Tells You Something Important.",
             desc: "The November 2026 government shutdown cut telehealth extensions along with safety-net pay. Hospital IT buyers shifted to must-haves. Here is what that means now.",
