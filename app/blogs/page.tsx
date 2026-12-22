@@ -20,7 +20,7 @@ export default function BlogPage() {
             image: "/images/hospital-ai-roi-why-leaders-cannot-measure-returns.webp",
             alt: "Hospital AI ROI: Why Leaders Cannot Measure Returns — healthcare leader reviewing an analytics screen showing AI investment of 5% to 25% of IT budget, unclear ROI status, nearly two-thirds expecting returns within 3 years, and the Baseline, Owner, and Kill Date approach.",
             link: '/blogs/hospital-ai-roi-why-leaders-cannot-measure-returns',
-            date: 'December 22, 2026'
+            date: 'December 21, 2026'
         },
         {
             id: 88,
