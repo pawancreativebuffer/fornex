@@ -14,6 +14,15 @@ export const metadata = {
 export default function BlogPage() {
     const blogs = [
         {
+            id: 89,
+            title: "Hospitals Are Putting Real Budget Into AI and Can't Say What They're Getting Back",
+            desc: "A Bain survey found most hospital leaders cannot measure AI ROI. Here is a simple baseline, owner and kill-date test to use before your next AI purchase.",
+            image: "/images/hospital-ai-roi-why-leaders-cannot-measure-returns.webp",
+            alt: "Hospital AI ROI: Why Leaders Cannot Measure Returns — healthcare leader reviewing an analytics screen showing AI investment of 5% to 25% of IT budget, unclear ROI status, nearly two-thirds expecting returns within 3 years, and the Baseline, Owner, and Kill Date approach.",
+            link: '/blogs/hospital-ai-roi-why-leaders-cannot-measure-returns',
+            date: 'December 22, 2026'
+        },
+        {
             id: 88,
             title: "Ohio State Wexner Signed a 5-Year Smart Hospital Deal With Microsoft. Here Is Why It Matters Beyond the Press Release.",
             desc: "Ohio State Wexner Medical Center and Microsoft signed a 5-year smart hospital deal. Here is what the partnership covers along with what it means for hospital IT.",
