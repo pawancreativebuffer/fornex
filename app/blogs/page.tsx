@@ -14,22 +14,40 @@ export const metadata = {
 export default function BlogPage() {
     const blogs = [
         {
+            id: 90,
+            title: "Hospitals Are Putting Real Budget Into AI and Can't Say What They're Getting Back",
+            desc: "A Bain survey found most hospital leaders cannot measure AI ROI. Here is a simple baseline, owner and kill-date test to use before your next AI purchase.",
+            image: "/images/hospital-ai-roi-2026.webp",
+            alt: "Hospital AI ROI: Why Leaders Cannot Measure Returns — healthcare leader reviewing an analytics screen showing AI investment of 5% to 25% of IT budget, unclear ROI status, nearly two-thirds expecting returns within 3 years, and the Baseline, Owner, and Kill Date approach.",
+            link: '/blogs/hospital-ai-roi-2026',
+            date: 'December 24, 2026'
+        },
+        {
+            id: 89,
+            title: "The 2027 Medicare Fee Schedule Is Final. Here's What Billing Teams Should Do Before January 1.",
+            desc: "CMS cut the 2027 Medicare physician conversion factor by up to 2.31%. Here is what changes on January 1 and how billing teams should prepare for it now.",
+            image: "/images/2027-medicare-physician-fee-schedule.webp",
+            alt: "Hospital entrance illustrating the 2027 Medicare fee schedule cut, with conversion factors of $32.63, down 2.31% for non-APM clinicians, and $32.95, down 1.83% for APM participants.",
+            link: '/blogs/2027-medicare-physician-fee-schedule',
+            date: 'December 21, 2026'
+        },
+        {
             id: 88,
             title: "Ohio State Wexner Signed a 5-Year Smart Hospital Deal With Microsoft. Here Is Why It Matters Beyond the Press Release.",
             desc: "Ohio State Wexner Medical Center and Microsoft signed a 5-year smart hospital deal. Here is what the partnership covers along with what it means for hospital IT.",
             image: "/images/smart-hospital-microsoft-2026.webp",
-            alt: "Healthcare professional reviewing an AI-enabled hospital dashboard outside the Ohio State Wexner Medical Center, illustrating the five-year smart hospital partnership with Microsoft and its focus on clinical workflows, integrated infrastructure, EHR connectivity and patient monitoring.",
+            alt: "Modern Ohio State Wexner Medical Center building with Microsoft branding and a digital healthcare technology interface illustrating the five-year smart hospital partnership, AI-enabled workflows, Azure infrastructure and connected hospital systems",
             link: '/blogs/smart-hospital-microsoft-2026',
-            date: 'December 8, 2026'
+            date: 'December 10, 2026'
         },
         {
             id: 87,
             title: "Hospitals Spent Billions on Revenue Cycle AI. They Wrote Off More Money Anyway.",
             desc: "Kodiak estimates US hospitals wrote off $132.2B in 2025 despite rising AI budgets. Most of it is bad debt, not denials. Here is where to focus first.",
             image: "/images/hospital-revenue-leakage-2025.webp",
-            alt: "Hospital finance professional reviewing a revenue cycle analytics dashboard showing the estimated $132.2 billion in US hospital revenue losses from bad debt and final insurance denials in 2025.",
+            alt: "Hospital building with a revenue analytics graphic showing $132.2 billion in estimated 2025 revenue losses, alongside documents labelled bad debt and final denials.",
             link: '/blogs/hospital-revenue-leakage-2025',
-            date: 'December 7, 2026'
+            date: 'December 17, 2026'
         },
         {
             id: 86,

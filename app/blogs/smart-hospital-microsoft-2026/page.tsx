@@ -54,7 +54,7 @@ export default function BlogPost() {
                                 </div>
                                 <div>
                                     <p className="text-xs uppercase tracking-wider text-white/50 font-medium text-left">Published</p>
-                                    <p className="font-medium text-white">December 8, 2026</p>
+                                    <p className="font-medium text-white">December 10, 2026</p>
                                 </div>
                             </div>
                         </div>
@@ -71,7 +71,7 @@ export default function BlogPost() {
                             <div className="bg-white rounded-3xl p-4 md:p-6 shadow-[0_20px_50px_rgba(0,0,0,0.05)] border border-slate-100">
                                 <img
                                     src="/images/smart-hospital-microsoft-2026.webp"
-                                    alt="Healthcare professional reviewing an AI-enabled hospital dashboard outside the Ohio State Wexner Medical Center, illustrating the five-year smart hospital partnership with Microsoft and its focus on clinical workflows, integrated infrastructure, EHR connectivity and patient monitoring."
+                                    alt="Modern Ohio State Wexner Medical Center building with Microsoft branding and a digital healthcare technology interface illustrating the five-year smart hospital partnership, AI-enabled workflows, Azure infrastructure and connected hospital systems"
                                     className="w-full object-cover rounded-2xl mb-10 shadow-lg"
                                 />
 
@@ -122,7 +122,7 @@ export default function BlogPost() {
 
                                     <img
                                         src="/images/smart-hospital-microsoft-infographic.webp"
-                                        alt="Infographic explaining the Ohio State Wexner and Microsoft five-year smart hospital partnership, covering its scope, AI-enabled clinical workflows, Azure infrastructure, EHR integration, patient monitoring, healthcare AI market implications and recommended actions for hospital CIOs."
+                                        alt="Infographic explaining the Ohio State Wexner and Microsoft smart hospital partnership, including AI-enabled clinical workflows, Azure infrastructure, EHR integration, patient care, healthcare AI market implications and three recommended actions for hospital CIOs."
                                         className="w-full object-cover rounded-2xl mb-10 shadow-lg"
                                     />
 

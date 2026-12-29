@@ -54,7 +54,7 @@ export default function BlogPost() {
                                 </div>
                                 <div>
                                     <p className="text-xs uppercase tracking-wider text-white/50 font-medium text-left">Published</p>
-                                    <p className="font-medium text-white">December 7, 2026</p>
+                                    <p className="font-medium text-white">December 17, 2026</p>
                                 </div>
                             </div>
                         </div>
@@ -71,7 +71,7 @@ export default function BlogPost() {
                             <div className="bg-white rounded-3xl p-4 md:p-6 shadow-[0_20px_50px_rgba(0,0,0,0.05)] border border-slate-100">
                                 <img
                                     src="/images/hospital-revenue-leakage-2025.webp"
-                                    alt="Hospital finance professional reviewing a revenue cycle analytics dashboard showing the estimated $132.2 billion in US hospital revenue losses from bad debt and final insurance denials in 2025."
+                                    alt="Hospital building with a revenue analytics graphic showing $132.2 billion in estimated 2025 revenue losses, alongside documents labelled bad debt and final denials."
                                     className="w-full object-cover rounded-2xl mb-10 shadow-lg"
                                 />
 
@@ -122,7 +122,7 @@ export default function BlogPost() {
 
                                     <img
                                         src="/images/hospital-revenue-leakage-2025-infographic.webp"
-                                        alt="Infographic explaining hospital revenue leakage, the estimated split between bad debt and final insurance denials, limitations of revenue cycle AI and strategies including price transparency, financial assistance screening, payment plans and insurance verification."
+                                        alt="Infographic showing $132.2 billion in estimated hospital revenue losses in 2025, the impact of bad debt and final denials, reasons revenue cycle AI has not solved the problem, and recommended hospital actions."
                                         className="w-full object-cover rounded-2xl mb-10 shadow-lg"
                                     />
 
